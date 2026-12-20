@@ -1,8 +1,8 @@
-# KFC Sales Dashboard
+# King County Housing Dashboard
 
-An Excel portfolio project: a raw public dataset taken through a full data-cleaning pass, then shaped into a multi-page, slicer-driven sales dashboard with PivotTables, KPI cards and charts.
+An Excel portfolio project: a public King County house-sales dataset taken through a full data-cleaning pass, then shaped into a multi-page, slicer-driven dashboard with PivotTables, KPI cards and charts.
 
-**About the data:** the figures in this workbook come from a public sample dataset used as the subject of this exercise. They are not KFC's own sales data. The KFC branding is a design exercise applied on top of the analysis.
+**About the data:** the figures come from a public King County housing dataset, used here as the subject of the exercise. They are not any company's own sales figures, and the King County Housing Authority branding is a design treatment applied to a public dataset, not a report published by the Authority.
 
 ![Dashboard overview](screenshot-01-overview.png)
 
@@ -10,12 +10,12 @@ An Excel portfolio project: a raw public dataset taken through a full data-clean
 
 | File / sheet | What it holds |
 | --- | --- |
-| [`kfc-sales-dashboard.xlsx`](kfc-sales-dashboard.xlsx) | The complete workbook: imported data, cleaned data, cleaning report, 23 PivotTables and the dashboard pages |
+| [`king-county-housing-dashboard.xlsx`](king-county-housing-dashboard.xlsx) | The complete workbook: imported data, cleaned data, cleaning report, 23 PivotTables and the dashboard pages |
 | `Clean_Data` | 21,613 rows × 21 columns after cleaning (19 numeric, 1 date, 1 text), plus helper columns used by the PivotTables |
 | `Cleaning_Report` | Bilingual (English / Arabic) report: summary counts, the 20 cleaning steps and how many cells each touched, a column-by-column check, and the colour guide used on `Clean_Data` |
 | `Pivot_Tables` | 23 PivotTables answering the key questions, all controlled by 4 slicers |
-| `Overview` | Main dashboard page: KPI cards and four charts |
-| `View` | Second dashboard page: price by view and by quarter |
+| `Overview` | Main dashboard page, titled *KC House Performance Overview*: KPI cards and four charts |
+| `View` | Second dashboard page, titled *KC House Sales & Pricing Insights*: price by view and by quarter |
 | `Insight` | Written read-out of the results: summary bullets, a table per chart with share and verdict, and recommended actions |
 
 ## Data cleaning
@@ -79,4 +79,4 @@ A written read-out rather than a chart page: a summary of what the dashboard sho
 
 ## Opening the workbook
 
-Download [`kfc-sales-dashboard.xlsx`](kfc-sales-dashboard.xlsx) and open it in Excel. The dashboard pages are `Overview`, `View` and `Insight`; the slicers live on `Pivot_Tables`. If you change `Clean_Data`, right-click any PivotTable and choose **Refresh**.
+Download [`king-county-housing-dashboard.xlsx`](king-county-housing-dashboard.xlsx) and open it in Excel. The dashboard pages are `Overview`, `View` and `Insight`; the slicers live on `Pivot_Tables`. If you change `Clean_Data`, right-click any PivotTable and choose **Refresh**.
